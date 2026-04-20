@@ -1,0 +1,14 @@
+[
+  {
+    "id": "sample_1",
+    "title": "Shipping Policy",
+    "url": "https://example.com/shipping",
+    "content": "We offer standard and express shipping options across Canada."
+  },
+  {
+    "id": "sample_2",
+    "title": "Returns",
+    "url": "https://example.com/returns",
+    "content": "Returns are accepted within 30 days under standard conditions."
+  }
+]
