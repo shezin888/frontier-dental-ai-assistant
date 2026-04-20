@@ -11,6 +11,8 @@ AI-powered customer support chatbot built with RAG to answer queries on shipping
 - Python
 
 ## System Architecture
+![Architecture](https://github.com/shezin888/frontier-dental-ai-assistant/blob/master/data/FD.drawio%20(1).png)
+
 User → Streamlit UI → FastAPI → ChromaDB Retrieval → Ollama (LLM) → Response → UI
 
 ## How it works
